@@ -20,11 +20,13 @@ website/                       # 本宣传站（推到 Gitee 仓库根目录）
 └── README.md
 ```
 
-Gitee 仓库根目录另需放两个安装包（与 `index.html` / `app.js` 同级）：
+Gitee 仓库根目录放安装版；便携版因超过平台单文件上限，拆成两个分卷放在 `portable/`：
 
 ```
-WeChatWorkbench-1.3.0.4-Setup-x64.exe        # 安装版，约 95.7 MiB
-WeChatWorkbench-1.3.0.4-Windows-x64.zip      # 便携版，约 127 MiB
+WeChatWorkbench-1.3.0.4-Setup-x64.exe                    # 安装版，约 95.7 MiB
+portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1   # 便携版分卷 1，约 63.5 MiB
+portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2   # 便携版分卷 2，约 63.5 MiB
+portable/合并说明.txt                                    # 合并命令说明
 ```
 
 ## 本地预览
@@ -42,7 +44,7 @@ python -m http.server 8080
 仓库地址：<https://gitee.com/zcmmmm/wechat-workbench>
 
 1. 把 `website/` 里的**内容**（不是 `website/` 这层目录）推到仓库根目录，再把两个安装包放到根目录。
-2. `app.js` 顶部的 `SITE` 已按「安装包放在仓库根目录、走 raw 直链」填好：
+2. `app.js` 顶部的 `SITE` 已按「安装包放在仓库根目录 / 便携版分卷放在 `portable/`、走 raw 直链」填好：
 
 ```js
 const SITE = {
@@ -50,17 +52,14 @@ const SITE = {
   releaseDate: "2026 年 12 月",
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
   setupUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
-  zipUrl:  "https://gitee.com/zcmmmm/wechat-workbench/raw/master/WeChatWorkbench-1.3.0.4-Windows-x64.zip",
+  zipUrl:  "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1",
+  zip2Url: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2",
 };
 ```
 
-   - 若仓库默认分支是 `main`，把上面两条 `raw/master` 改成 `raw/main`。
-   - 若改用「发行版（Release）」附件，换成 Release 的下载直链即可。
+   - 若仓库默认分支是 `main`，把 `raw/master` 全部改成 `raw/main`。
 
-3. **单文件 100 MB 限制**：Gitee 普通仓库单文件上限约 100 MiB。安装版（95.7 MiB）通常能直接推；便携版（127 MiB）会超限，需要任选其一：
-   - 把便携版作为 **Gitee 发行版附件**上传（附件下载直链填进 `zipUrl`）；
-   - 或拆成多个 < 100 MiB 的分卷，页面说明让用户合并；
-   - 或改用 Git LFS（需仓库开启 LFS）。
+3. **单文件 100 MB 限制**：Gitee 普通仓库单文件上限约 100 MB。安装版（95.7 MiB）可单个推送；便携版（127 MiB）已拆成两个约 63.5 MiB 的分卷，页面上的「下载便携版」按钮指向分卷 1/2，旁边给出分卷 2/2 与合并说明。若想单文件下载，可在 Gitee 仓库「发行版」上传完整 zip 作为附件，再把 `zipUrl` 改成附件直链。
 4. 开启 Gitee Pages：仓库「服务 → Gitee Pages」，部署分支选 `master`，目录留空。
 5. （可选）上线后把 `index.html` 里 `<meta property="og:image" content="assets/og.png" />` 改成带域名的完整地址，社交分享才能显示封面图。
 

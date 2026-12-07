@@ -12,7 +12,8 @@ const SITE = {
   releaseDate: "2026 年 12 月",
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
   setupUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
-  zipUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/WeChatWorkbench-1.3.0.4-Windows-x64.zip",
+  zipUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1",
+  zip2Url: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2",
 };
 
 /* 判断某个链接是否为待填占位符 */
@@ -26,6 +27,7 @@ function applyConfig() {
     repo: SITE.repoUrl,
     setup: SITE.setupUrl,
     zip: SITE.zipUrl,
+    zip2: SITE.zip2Url,
   };
   document.querySelectorAll("[data-link]").forEach((el) => {
     const key = el.getAttribute("data-link");

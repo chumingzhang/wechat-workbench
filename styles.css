@@ -623,6 +623,8 @@ img { max-width: 100%; display: block; }
 .download-card .section-head { margin-bottom: 34px; }
 .download-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .download-hint { margin: 22px 0 0; color: var(--muted-foreground); font-size: 13.5px; }
+.download-hint a { color: var(--primary); }
+.download-hint a:hover { text-decoration: underline; }
 
 /* ============================== 扫码咨询 ============================== */
 .contact-card {
