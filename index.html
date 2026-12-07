@@ -66,7 +66,7 @@
           <a class="btn btn-primary btn-lg" data-link="setup" href="#" rel="noopener">
             下载 Windows 版
           </a>
-          <a class="btn btn-ghost btn-lg" href="#demo">先看看界面</a>
+          <a class="btn btn-ghost btn-lg" href="#features">先看看界面</a>
         </div>
         <p class="hero-meta">
           <span>Windows 10 / 11 · x64</span>
@@ -78,192 +78,12 @@
       </div>
     </section>
 
-    <!-- ============ 交互演示 ============ -->
-    <section class="section demo-section" id="demo">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-kicker">交互演示</p>
-          <h2 class="section-title">五个模块，一个工作台</h2>
-          <p class="section-sub">点击左侧菜单切换模块，看看每个模块都在做什么。</p>
-        </div>
-
-        <div class="demo-window" role="img" aria-label="微信工作台界面演示">
-          <div class="demo-titlebar">
-            <div class="demo-traffic">
-              <span class="t t-min"></span><span class="t t-max"></span><span class="t t-close"></span>
-            </div>
-            <div class="demo-title">微信工作台 · 桌面版</div>
-            <div class="demo-titlebar-spacer"></div>
-          </div>
-
-          <div class="demo-body">
-            <aside class="demo-sidebar">
-              <div class="demo-side-brand">
-                <img src="assets/icon.png" alt="" width="22" height="22" />
-                <span>微信工作台</span>
-              </div>
-              <nav class="demo-nav" id="demo-nav">
-                <button class="demo-nav-item is-active" data-module="add">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M19 8v6M22 11h-6"/></svg>
-                  <span>添加好友</span>
-                </button>
-                <button class="demo-nav-item" data-module="send">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 2 15 22l-4-9-9-4z"/></svg>
-                  <span>发送消息</span>
-                </button>
-                <button class="demo-nav-item" data-module="forward">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 3h5v5"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m21 3-7 7"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
-                  <span>转发消息</span>
-                </button>
-                <button class="demo-nav-item" data-module="export">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 10l5 5 5-5"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 15V3"/></svg>
-                  <span>导出通讯录</span>
-                </button>
-                <button class="demo-nav-item" data-module="multi">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m12 2 10 5-10 5L2 7z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m2 12 10 5 10-5"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m2 17 10 5 10-5"/></svg>
-                  <span>微信多开</span>
-                </button>
-              </nav>
-              <div class="demo-side-foot">
-                <span class="demo-ver">v1.3.0.4</span>
-                <span class="demo-ver-label">桌面版</span>
-              </div>
-            </aside>
-
-            <div class="demo-main">
-              <!-- 添加好友 -->
-              <div class="demo-panel is-active" data-panel="add">
-                <div class="demo-panel-head">
-                  <h3>添加好友</h3>
-                  <p>按 Excel 模板填写名单，运行后由程序逐步操作微信。</p>
-                </div>
-                <div class="demo-row">
-                  <button class="demo-btn demo-btn-primary">导入名单</button>
-                  <button class="demo-btn demo-btn-ghost">下载模板</button>
-                </div>
-                <table class="demo-table">
-                  <thead><tr><th><span class="demo-check checked"></span></th><th>微信号 / 手机号</th><th>申请语</th><th>备注</th><th>状态</th></tr></thead>
-                  <tbody>
-                    <tr><td><span class="demo-check checked"></span></td><td>wxid_alpha001</td><td>你好，我是 XX 的同事</td><td>客户 · 华东</td><td><span class="demo-tag ok">待运行</span></td></tr>
-                    <tr><td><span class="demo-check checked"></span></td><td>wxid_beta002</td><td>你好，通过下项目群</td><td>供应商</td><td><span class="demo-tag ok">待运行</span></td></tr>
-                    <tr><td><span class="demo-check"></span></td><td>wxid_gamma003</td><td>—</td><td>—</td><td><span class="demo-tag mute">跳过</span></td></tr>
-                  </tbody>
-                </table>
-                <div class="demo-row demo-row-end">
-                  <button class="demo-btn demo-btn-ghost">仅预演</button>
-                  <button class="demo-btn demo-btn-primary">开始添加</button>
-                </div>
-              </div>
-
-              <!-- 发送消息 -->
-              <div class="demo-panel" data-panel="send">
-                <div class="demo-panel-head">
-                  <h3>发送消息</h3>
-                  <p>左侧勾选好友，右侧编辑文本与文件，一次发送。</p>
-                </div>
-                <div class="demo-split">
-                  <div class="demo-list">
-                    <label class="demo-friend"><span class="demo-check checked"></span><span class="demo-avatar">张</span><span class="demo-friend-name">张三</span></label>
-                    <label class="demo-friend"><span class="demo-check checked"></span><span class="demo-avatar">李</span><span class="demo-friend-name">李四</span></label>
-                    <label class="demo-friend"><span class="demo-check checked"></span><span class="demo-avatar">王</span><span class="demo-friend-name">王五</span></label>
-                    <label class="demo-friend"><span class="demo-check"></span><span class="demo-avatar">赵</span><span class="demo-friend-name">赵六</span></label>
-                  </div>
-                  <div class="demo-editor">
-                    <textarea class="demo-textarea" placeholder="输入要发送的消息…">本周项目进度同步已发送，请查收。</textarea>
-                    <div class="demo-file"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6"/></svg> 进度周报.xlsx</div>
-                  </div>
-                </div>
-                <div class="demo-row demo-row-end">
-                  <button class="demo-btn demo-btn-ghost">仅预演</button>
-                  <button class="demo-btn demo-btn-primary">开始发送</button>
-                </div>
-              </div>
-
-              <!-- 转发消息 -->
-              <div class="demo-panel" data-panel="forward">
-                <div class="demo-panel-head">
-                  <h3>转发消息</h3>
-                  <p>从文件传输助手选择消息，再勾选好友，一次转发。</p>
-                </div>
-                <div class="demo-row">
-                  <button class="demo-btn demo-btn-ghost">从文件传输助手选择</button>
-                </div>
-                <div class="demo-picked">
-                  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                  已选 1 条消息 · 「会议纪要.docx」
-                </div>
-                <div class="demo-list">
-                  <label class="demo-friend"><span class="demo-check checked"></span><span class="demo-avatar">陈</span><span class="demo-friend-name">陈组长</span></label>
-                  <label class="demo-friend"><span class="demo-check checked"></span><span class="demo-avatar">刘</span><span class="demo-friend-name">刘经理</span></label>
-                  <label class="demo-friend"><span class="demo-check"></span><span class="demo-avatar">周</span><span class="demo-friend-name">周同事</span></label>
-                </div>
-                <div class="demo-row demo-row-end">
-                  <button class="demo-btn demo-btn-ghost">仅预演</button>
-                  <button class="demo-btn demo-btn-primary">开始转发</button>
-                </div>
-              </div>
-
-              <!-- 导出通讯录 -->
-              <div class="demo-panel" data-panel="export">
-                <div class="demo-panel-head">
-                  <h3>导出通讯录</h3>
-                  <p>查看好友、按标签筛选，勾选后导出为 Excel。</p>
-                </div>
-                <table class="demo-table">
-                  <thead><tr><th><span class="demo-check checked"></span></th><th>昵称</th><th>备注</th><th>标签</th></tr></thead>
-                  <tbody>
-                    <tr><td><span class="demo-check checked"></span></td><td>张三</td><td>华东区销售</td><td><span class="demo-tag">客户</span></td></tr>
-                    <tr><td><span class="demo-check checked"></span></td><td>李四</td><td>采购部</td><td><span class="demo-tag">供应商</span></td></tr>
-                    <tr><td><span class="demo-check checked"></span></td><td>王五</td><td>—</td><td><span class="demo-tag">同事</span></td></tr>
-                  </tbody>
-                </table>
-                <div class="demo-row demo-row-end">
-                  <button class="demo-btn demo-btn-primary">导出 Excel（已选 3 人）</button>
-                </div>
-              </div>
-
-              <!-- 微信多开 -->
-              <div class="demo-panel" data-panel="multi">
-                <div class="demo-panel-head">
-                  <h3>微信多开</h3>
-                  <p>输入数量，自动找到微信后一次性连续启动，逐个扫码登录。</p>
-                </div>
-                <div class="demo-count">
-                  <label>多开数量</label>
-                  <div class="demo-count-box">
-                    <button class="demo-count-btn" aria-label="减少">−</button>
-                    <span class="demo-count-num" id="demo-count-num">3</span>
-                    <button class="demo-count-btn" aria-label="增加">+</button>
-                    <span class="demo-count-range">1 ~ 50</span>
-                  </div>
-                </div>
-                <div class="demo-row demo-row-end">
-                  <button class="demo-btn demo-btn-primary">开始多开</button>
-                </div>
-              </div>
-            </div>
-
-            <aside class="demo-log">
-              <div class="demo-log-head">运行日志</div>
-              <div class="demo-log-body" aria-hidden="true">
-                <p class="log-line"><span class="log-time">09:01:02</span> 已连接微信，账号：wxid_demo</p>
-                <p class="log-line"><span class="log-time">09:01:03</span> 通讯录读取完成，共 1,204 位好友</p>
-                <p class="log-line"><span class="log-time">09:01:05</span> 名单预演：3 条可运行，0 条异常</p>
-                <p class="log-line log-ok"><span class="log-time">09:01:06</span> 正在运行…</p>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ 功能概览（每个模块一个框） ============ -->
     <section class="section features-section" id="features">
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">功能概览</p>
           <h2 class="section-title">五大模块 · 看看真实界面</h2>
-          <p class="section-sub">以「添加好友」为主打模块，另外四个覆盖发消息、转发、导出与多开。点击截图可放大查看。</p>
         </div>
 
         <div class="module-grid">

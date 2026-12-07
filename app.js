@@ -75,34 +75,6 @@ function initNav() {
 /* --------------------------------------------------------------------------
    交互演示：切换模块 + 多开数量 +− 
    -------------------------------------------------------------------------- */
-function initDemo() {
-  const nav = document.getElementById("demo-nav");
-  if (!nav) return;
-
-  nav.querySelectorAll(".demo-nav-item").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      nav.querySelectorAll(".demo-nav-item").forEach((b) => b.classList.remove("is-active"));
-      btn.classList.add("is-active");
-      const module = btn.getAttribute("data-module");
-      document.querySelectorAll(".demo-panel").forEach((p) => p.classList.remove("is-active"));
-      const panel = document.querySelector(`.demo-panel[data-panel="${module}"]`);
-      if (panel) panel.classList.add("is-active");
-    });
-  });
-
-  // 微信多开数量 +−
-  const numEl = document.getElementById("demo-count-num");
-  if (numEl) {
-    const wrap = numEl.closest(".demo-count-box");
-    const minus = wrap.querySelector(".demo-count-btn[aria-label='减少']");
-    const plus = wrap.querySelector(".demo-count-btn[aria-label='增加']");
-    let n = 3;
-    const render = () => (numEl.textContent = n);
-    minus.addEventListener("click", () => { n = Math.max(1, n - 1); render(); });
-    plus.addEventListener("click", () => { n = Math.min(50, n + 1); render(); });
-  }
-}
-
 /* --------------------------------------------------------------------------
    截图灯箱
    -------------------------------------------------------------------------- */
@@ -135,7 +107,7 @@ function initLightbox() {
    -------------------------------------------------------------------------- */
 function initReveal() {
   const targets = document.querySelectorAll(
-    ".module-card, .step-card, .privacy-point, .changelog-item, .faq-item, .demo-window"
+    ".module-card, .step-card, .privacy-point, .changelog-item, .faq-item"
   );
   if (!("IntersectionObserver" in window)) return;
   const io = new IntersectionObserver(
@@ -158,7 +130,6 @@ function initReveal() {
 document.addEventListener("DOMContentLoaded", () => {
   applyConfig();
   initNav();
-  initDemo();
   initLightbox();
   initReveal();
 });

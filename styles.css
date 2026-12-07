@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    微信工作台 · 宣传站样式
    色系与桌面应用同款：沿用 frontend/src/styles/globals.css 的浅色 :root token
    （桌面应用默认浅色主题，不用暗色）。
@@ -210,209 +210,6 @@ img { max-width: 100%; display: block; }
 }
 .section-sub { margin: 0; color: var(--muted-foreground); font-size: 17px; }
 
-/* ============================== 交互演示 ============================== */
-.demo-section { background: var(--bg-alt); }
-.demo-window {
-  max-width: 1000px;
-  margin: 0 auto;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--card);
-  box-shadow: 0 20px 60px rgba(16, 60, 40, 0.12);
-}
-.demo-titlebar {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--border);
-  background: var(--bg-alt);
-}
-.demo-traffic { display: flex; gap: 7px; }
-.demo-traffic .t { width: 12px; height: 12px; border-radius: 50%; }
-.t-min { background: #f5a623; }
-.t-max { background: #2ecc71; }
-.t-close { background: #e74c3c; }
-.demo-title { flex: 1; text-align: center; color: var(--muted-foreground); font-size: 13px; }
-.demo-titlebar-spacer { width: 48px; }
-.demo-body { display: grid; grid-template-columns: 200px 1fr 240px; min-height: 460px; }
-
-.demo-sidebar {
-  border-right: 1px solid var(--border);
-  background: var(--background);
-  display: flex;
-  flex-direction: column;
-}
-.demo-side-brand {
-  display: flex; align-items: center; gap: 8px;
-  padding: 16px 16px 12px;
-  font-weight: 600; font-size: 14px;
-}
-.demo-side-brand img { border-radius: 5px; }
-.demo-nav { display: flex; flex-direction: column; gap: 2px; padding: 0 8px; }
-.demo-nav-item {
-  display: flex; align-items: center; gap: 10px;
-  padding: 9px 12px;
-  border: 0; border-radius: 8px;
-  background: none;
-  color: var(--muted-foreground);
-  font-size: 14px;
-  text-align: left;
-  transition: background 0.15s, color 0.15s;
-}
-.demo-nav-item svg { width: 18px; height: 18px; flex: none; }
-.demo-nav-item:hover { color: var(--foreground); }
-.demo-nav-item.is-active { background: var(--accent); color: var(--primary); }
-.demo-side-foot {
-  margin-top: auto;
-  padding: 14px 16px;
-  border-top: 1px solid var(--border);
-  display: flex; align-items: center; gap: 8px;
-}
-.demo-ver { font-family: var(--font-mono); font-size: 12px; color: var(--muted-foreground); }
-.demo-ver-label { font-size: 11px; color: var(--muted-foreground); opacity: 0.7; }
-
-.demo-main { padding: 22px; overflow: hidden; }
-.demo-panel { display: none; }
-.demo-panel.is-active { display: block; }
-.demo-panel-head { margin-bottom: 18px; }
-.demo-panel-head h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
-.demo-panel-head p { margin: 0; color: var(--muted-foreground); font-size: 13.5px; }
-
-.demo-row { display: flex; gap: 10px; margin-bottom: 16px; }
-.demo-row-end { margin-top: 18px; justify-content: flex-end; }
-.demo-btn {
-  padding: 8px 16px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  font-size: 13.5px;
-  font-weight: 500;
-  background: none;
-  color: var(--foreground);
-  transition: background 0.15s, border-color 0.15s;
-}
-.demo-btn:hover { border-color: var(--muted-foreground); }
-.demo-btn-primary { background: var(--primary); color: var(--primary-foreground); border-color: transparent; }
-.demo-btn-primary:hover { background: var(--primary-strong); }
-.demo-btn-ghost { background: transparent; }
-
-.demo-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.demo-table th, .demo-table td {
-  text-align: left;
-  padding: 8px 10px;
-  border-bottom: 1px solid var(--border);
-}
-.demo-table th { color: var(--muted-foreground); font-weight: 500; font-size: 12.5px; }
-.demo-table td { color: var(--foreground); }
-
-.demo-check {
-  display: inline-block;
-  width: 14px; height: 14px;
-  border: 1.5px solid var(--muted-foreground);
-  border-radius: 4px;
-  vertical-align: middle;
-}
-.demo-check.checked { background: var(--primary); border-color: var(--primary); position: relative; }
-.demo-check.checked::after {
-  content: ""; position: absolute; left: 4px; top: 1px;
-  width: 4px; height: 8px;
-  border: solid var(--primary-foreground); border-width: 0 2px 2px 0;
-  transform: rotate(45deg);
-}
-.demo-tag {
-  display: inline-block;
-  padding: 2px 9px;
-  border-radius: 999px;
-  font-size: 11.5px;
-  background: var(--accent);
-  color: var(--muted-foreground);
-}
-.demo-tag.ok { background: rgba(3, 220, 108, 0.12); color: var(--primary); }
-.demo-tag.mute { opacity: 0.6; }
-
-.demo-split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 4px; }
-.demo-list { display: flex; flex-direction: column; gap: 6px; }
-.demo-friend {
-  display: flex; align-items: center; gap: 10px;
-  padding: 8px 10px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  font-size: 13.5px;
-  cursor: default;
-}
-.demo-avatar {
-  width: 24px; height: 24px; border-radius: 50%;
-  background: var(--accent); color: var(--primary);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 12px; flex: none;
-}
-.demo-editor { display: flex; flex-direction: column; gap: 10px; }
-.demo-textarea {
-  flex: 1; min-height: 92px;
-  background: var(--background);
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  color: var(--foreground);
-  padding: 10px 12px;
-  font-size: 13.5px;
-  font-family: inherit;
-  resize: none;
-}
-.demo-file {
-  display: flex; align-items: center; gap: 7px;
-  padding: 8px 12px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  font-size: 13px;
-  color: var(--muted-foreground);
-  background: var(--background);
-}
-.demo-picked {
-  display: flex; align-items: center; gap: 8px;
-  padding: 9px 12px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  font-size: 13.5px;
-  color: var(--muted-foreground);
-  margin-bottom: 12px;
-  background: var(--background);
-}
-.demo-count { margin-bottom: 18px; }
-.demo-count label { display: block; font-size: 13px; color: var(--muted-foreground); margin-bottom: 8px; }
-.demo-count-box { display: flex; align-items: center; gap: 12px; }
-.demo-count-btn {
-  width: 32px; height: 32px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background: var(--background);
-  color: var(--foreground);
-  font-size: 17px;
-  line-height: 1;
-}
-.demo-count-btn:hover { border-color: var(--primary); }
-.demo-count-num { font-size: 22px; font-weight: 600; min-width: 24px; text-align: center; }
-.demo-count-range { font-size: 12.5px; color: var(--muted-foreground); }
-
-.demo-log {
-  border-left: 1px solid var(--border);
-  background: var(--background);
-  display: flex;
-  flex-direction: column;
-}
-.demo-log-head {
-  padding: 12px 14px;
-  font-size: 12.5px;
-  color: var(--muted-foreground);
-  border-bottom: 1px solid var(--border);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-.demo-log-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
-.log-line { margin: 0; font-family: var(--font-mono); font-size: 11.5px; color: var(--muted-foreground); line-height: 1.5; }
-.log-line .log-time { color: var(--primary); opacity: 0.7; margin-right: 6px; }
-.log-line.log-ok { color: var(--foreground); }
-
 /* ============================== 功能概览（每个模块一个框） ============================== */
 .module-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .module-card {
@@ -595,7 +392,7 @@ img { max-width: 100%; display: block; }
 /* 固定屏幕左侧竖直居中，窄屏隐藏以免遮挡正文。 */
 .qr-float {
   position: fixed;
-  left: 18px;
+  left: 20px;
   top: 50%;
   transform: translateY(-50%);
   z-index: 30;
@@ -603,33 +400,38 @@ img { max-width: 100%; display: block; }
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  padding: 10px 10px 9px;
+  padding: 11px 11px 10px;
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  box-shadow: 0 14px 40px rgba(16, 60, 40, 0.14);
+  border-radius: 18px;
+  box-shadow: 0 16px 42px rgba(16, 60, 40, 0.16);
   transition: box-shadow 0.2s ease;
 }
 .qr-float:hover { box-shadow: 0 18px 48px rgba(16, 60, 40, 0.2); }
 .qr-float img {
   display: block;
-  width: 168px;
+  width: 200px;
   height: auto;
-  border-radius: 8px;
+  border-radius: 9px;
   background: #fff;
 }
 .qr-float span { font-size: 11.5px; letter-spacing: 0.02em; color: var(--muted-foreground); }
 /* 窄屏缩小二维码，尽量不压到正文；手机端隐藏。 */
-@media (max-width: 1499px) {
-  .qr-float { left: 10px; }
-  .qr-float img { width: 110px; }
+@media (max-width: 1599px) {
+  .qr-float { left: 16px; }
+  .qr-float img { width: 168px; }
+}
+@media (max-width: 1439px) {
+  .qr-float { left: 12px; gap: 6px; padding: 9px 9px 8px; }
+  .qr-float img { width: 132px; }
 }
 @media (max-width: 1366px) {
-  .qr-float { left: 8px; gap: 6px; padding: 8px 8px 7px; }
-  .qr-float img { width: 76px; }
-  .qr-float span { font-size: 11px; }
+  .qr-float { left: 10px; }
+  .qr-float img { width: 96px; }
 }
-/* 再窄就没有留白可放，隐藏以免遮挡正文 */
+@media (max-width: 1279px) {
+  .qr-float { display: none; }
+}
 @media (max-width: 1279px) { .qr-float { display: none; } }
 
 /* ============================== 灯箱 ============================== */
@@ -687,19 +489,19 @@ img { max-width: 100%; display: block; }
 /* ============================== 入场动效 ============================== */
 /* 仅在 JS 可用时启用隐藏→显现动效；无 JS 时内容默认可见，保证可访问性。 */
 html.js .module-card, html.js .step-card, html.js .privacy-point,
-html.js .changelog-item, html.js .faq-item, html.js .demo-window {
+html.js .changelog-item, html.js .faq-item {
   opacity: 0;
   transform: translateY(14px);
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
 html.js .module-card.is-revealed, html.js .step-card.is-revealed, html.js .privacy-point.is-revealed,
-html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .demo-window.is-revealed {
+html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed {
   opacity: 1;
   transform: none;
 }
 @media (prefers-reduced-motion: reduce) {
   html.js .module-card, html.js .step-card, html.js .privacy-point,
-  html.js .changelog-item, html.js .faq-item, html.js .demo-window {
+  html.js .changelog-item, html.js .faq-item {
     opacity: 1;
     transform: none;
     transition: none;
@@ -722,12 +524,6 @@ html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .dem
     padding: 10px 24px;
   }
   .nav-links.open a { padding: 12px 0; border-bottom: 1px solid var(--border); }
-  .demo-body { grid-template-columns: 1fr; }
-  .demo-sidebar { border-right: 0; border-bottom: 1px solid var(--border); }
-  .demo-nav { flex-direction: row; flex-wrap: wrap; padding: 8px; }
-  .demo-side-foot { display: none; }
-  .demo-log { display: none; }
-  .demo-main { min-height: 320px; }
   .module-grid { grid-template-columns: 1fr; }
   .module-card-wide { grid-column: auto; }
   .module-card-wide .module-title { font-size: 26px; }
@@ -741,5 +537,4 @@ html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .dem
   .section { padding: 64px 0; }
   .hero-actions .btn { width: 100%; }
   .download-actions .btn { width: 100%; }
-  .demo-split { grid-template-columns: 1fr; }
 }
