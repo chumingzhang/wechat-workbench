@@ -413,7 +413,7 @@ img { max-width: 100%; display: block; }
 .log-line .log-time { color: var(--primary); opacity: 0.7; margin-right: 6px; }
 .log-line.log-ok { color: var(--foreground); }
 
-/* ============================== 功能概览 ============================== */
+/* ============================== 功能概览（真实界面 + 功能介绍） ============================== */
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -423,23 +423,60 @@ img { max-width: 100%; display: block; }
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
   transition: border-color 0.2s, transform 0.2s;
 }
 .feature-card:hover { border-color: var(--primary); transform: translateY(-3px); }
-.feature-card-wide { grid-column: 1 / -1; }
+
+/* 截图按钮基础样式（卡片内复用，点击开灯箱） */
+.shot {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: var(--bg-alt);
+  cursor: zoom-in;
+}
+.shot img { display: block; width: 100%; height: auto; }
+.shot-label {
+  position: absolute;
+  left: 14px; bottom: 14px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: rgba(13, 18, 15, 0.82);
+  backdrop-filter: blur(6px);
+  color: #f0f7f2;
+  font-size: 13px;
+  border: 1px solid var(--border);
+}
+
+/* 卡片内的截图按钮：去掉自身边框，与卡片融为一体 */
+.feature-card .shot {
+  cursor: zoom-in;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-alt);
+}
+.feature-card .shot img { transition: transform 0.35s ease; }
+.feature-card .shot:hover { transform: none; }
+.feature-card .shot:hover img { transform: scale(1.02); }
+.feature-card .shot-label { left: 12px; bottom: 12px; }
+.feature-body { padding: 22px 24px 26px; display: flex; flex-direction: column; }
+
+/* 主打模块：占两栏，左图右文 */
 .feature-primary {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 32px;
-  align-items: start;
+  grid-template-columns: 1.22fr 1fr;
+  align-items: stretch;
   position: relative;
-  overflow: hidden;
   background: linear-gradient(135deg, rgba(0, 195, 117, 0.16), rgba(0, 195, 117, 0.03) 55%), var(--card);
-  border: 1px solid rgba(0, 195, 117, 0.32);
-  border-radius: var(--radius-lg);
-  padding: 32px;
+  border-color: rgba(0, 195, 117, 0.32);
 }
 .feature-primary::after {
   content: "";
@@ -448,8 +485,19 @@ img { max-width: 100%; display: block; }
   background: radial-gradient(circle, rgba(0, 195, 117, 0.22), transparent 70%);
   pointer-events: none;
 }
+.feature-primary .shot {
+  display: flex;
+  align-items: center;
+  border-bottom: 0;
+  border-right: 1px solid var(--border);
+}
+.feature-primary .feature-body { position: relative; z-index: 1; padding: 28px 30px; }
+.feature-primary .feature-title { font-size: 27px; font-weight: 700; letter-spacing: -0.01em; }
+.feature-primary .feature-desc { font-size: 16px; }
+
 .feature-badge {
   display: inline-flex; align-items: center; gap: 6px;
+  align-self: flex-start;
   font-size: 12px; font-weight: 600; letter-spacing: 0.04em;
   color: var(--secondary-foreground);
   background: var(--secondary);
@@ -457,35 +505,15 @@ img { max-width: 100%; display: block; }
   padding: 4px 10px; border-radius: 999px;
   margin-bottom: 14px;
 }
-.feature-primary-copy { position: relative; z-index: 1; }
-.feature-primary-title { margin: 0 0 10px; font-size: 28px; font-weight: 700; letter-spacing: -0.01em; }
-.feature-primary-desc { margin: 0 0 16px; color: var(--muted-foreground); font-size: 16px; max-width: 52ch; }
-.feature-flow { display: flex; flex-direction: column; gap: 12px; position: relative; z-index: 1; }
-.flow-step {
-  display: flex; align-items: center; gap: 14px;
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 12px 14px;
-}
-.flow-num {
-  flex: none; width: 28px; height: 28px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 13px; font-weight: 700;
-  color: var(--primary-foreground);
-  background: var(--primary);
-}
-.flow-step b { display: block; font-size: 14px; color: var(--foreground); }
-.flow-step small { display: block; font-size: 12px; color: var(--muted-foreground); margin-top: 2px; }
 .feature-icon {
-  width: 46px; height: 46px;
+  width: 44px; height: 44px;
   border-radius: 12px;
   background: rgba(0, 195, 117, 0.12);
   color: var(--primary);
   display: flex; align-items: center; justify-content: center;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
-.feature-icon svg { width: 24px; height: 24px; }
+.feature-icon svg { width: 23px; height: 23px; }
 .feature-num {
   font-family: var(--font-mono);
   font-size: 12px;
@@ -508,6 +536,31 @@ img { max-width: 100%; display: block; }
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--primary);
 }
+/* 添加好友的四步流程：两列小卡片 */
+.feature-flow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+  position: relative;
+  z-index: 1;
+}
+.flow-step {
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.flow-num {
+  flex: none; width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700;
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+.flow-step b { display: block; font-size: 13.5px; color: var(--foreground); }
+.flow-step small { display: block; font-size: 12px; color: var(--muted-foreground); margin-top: 2px; }
 
 /* ============================== 数据处理 ============================== */
 .privacy-section { background: var(--bg-alt); }
@@ -648,7 +701,7 @@ img { max-width: 100%; display: block; }
 .qr-float:hover { box-shadow: 0 18px 48px rgba(16, 60, 40, 0.2); }
 .qr-float img {
   display: block;
-  width: 96px;
+  width: 140px;
   height: auto;
   border-radius: 8px;
   background: #fff;
@@ -657,46 +710,10 @@ img { max-width: 100%; display: block; }
 /* 窄屏缩小二维码，尽量不压到正文；手机端隐藏。 */
 @media (max-width: 1400px) {
   .qr-float { left: 10px; }
-  .qr-float img { width: 72px; }
+  .qr-float img { width: 104px; }
 }
-@media (max-width: 1200px) {
-  .qr-float { left: 6px; gap: 4px; padding: 6px 6px 5px; }
-  .qr-float img { width: 56px; }
-  .qr-float span { display: none; }
-}
-@media (max-width: 1024px) { .qr-float { display: none; } }
-
-/* ============================== 软件截图 ============================== */
-.shots-section { background: var(--bg-alt); }
-.shot-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-.shot {
-  position: relative;
-  padding: 0;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--card);
-  cursor: zoom-in;
-  transition: border-color 0.2s, transform 0.2s;
-}
-.shot:hover { border-color: var(--primary); transform: translateY(-3px); }
-.shot img { width: 100%; height: auto; }
-.shot-label {
-  position: absolute;
-  left: 14px; bottom: 14px;
-  padding: 5px 13px;
-  border-radius: 999px;
-  background: rgba(13, 18, 15, 0.82);
-  backdrop-filter: blur(6px);
-  color: #f0f7f2;
-  font-size: 13px;
-  border: 1px solid var(--border);
-}
-.shot-feature { grid-column: 1 / -1; }
+/* 再窄就没有留白可放，隐藏以免遮挡正文 */
+@media (max-width: 1279px) { .qr-float { display: none; } }
 
 /* ============================== 灯箱 ============================== */
 .lightbox {
@@ -753,19 +770,19 @@ img { max-width: 100%; display: block; }
 /* ============================== 入场动效 ============================== */
 /* 仅在 JS 可用时启用隐藏→显现动效；无 JS 时内容默认可见，保证可访问性。 */
 html.js .feature-card, html.js .step-card, html.js .privacy-point,
-html.js .changelog-item, html.js .faq-item, html.js .shot, html.js .demo-window {
+html.js .changelog-item, html.js .faq-item, html.js .demo-window {
   opacity: 0;
   transform: translateY(14px);
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
 html.js .feature-card.is-revealed, html.js .step-card.is-revealed, html.js .privacy-point.is-revealed,
-html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .shot.is-revealed, html.js .demo-window.is-revealed {
+html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .demo-window.is-revealed {
   opacity: 1;
   transform: none;
 }
 @media (prefers-reduced-motion: reduce) {
   html.js .feature-card, html.js .step-card, html.js .privacy-point,
-  html.js .changelog-item, html.js .faq-item, html.js .shot, html.js .demo-window {
+  html.js .changelog-item, html.js .faq-item, html.js .demo-window {
     opacity: 1;
     transform: none;
     transition: none;
@@ -795,12 +812,11 @@ html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .sho
   .demo-log { display: none; }
   .demo-main { min-height: 320px; }
   .feature-grid { grid-template-columns: 1fr; }
-  .feature-card-wide { grid-column: auto; }
-  .feature-primary { grid-template-columns: 1fr; gap: 22px; }
+  .feature-primary { grid-template-columns: 1fr; }
+  .feature-primary .shot { border-right: 0; border-bottom: 1px solid var(--border); }
+  .feature-primary .feature-body { padding: 22px 24px 26px; }
   .privacy-inner { grid-template-columns: 1fr; gap: 36px; }
   .step-grid { grid-template-columns: 1fr; }
-  .shot-grid { grid-template-columns: 1fr; }
-  .shot-feature { grid-column: auto; }
   .footer-bottom { flex-direction: column; }
 }
 @media (max-width: 560px) {

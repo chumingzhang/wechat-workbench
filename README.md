@@ -77,7 +77,7 @@ const SITE = {
 | 版本号、文案、FAQ、二维码 | `index.html` 对应区块 |
 | 左侧悬浮二维码位置 | `styles.css` 的 `.qr-float`（默认左侧竖直居中，窄屏隐藏） |
 | 颜色 / 样式 | `styles.css`（`:root` 里的 token 与项目 `globals.css` 一致） |
-| 截图 | 替换 `assets/shot-*.webp`（用 `tools/gen_site_assets.py` 重新生成） |
+| 模块截图（功能概览卡片） | 替换 `assets/shot-*.webp`（用 `tools/gen_site_assets.py` 重新生成） |
 | 图标 / og 分享图 / 二维码 | 替换 `assets/` 下对应文件，或重跑 `tools/gen_site_assets.py` |
 
 ## 重新生成素材
