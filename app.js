@@ -135,7 +135,7 @@ function initLightbox() {
    -------------------------------------------------------------------------- */
 function initReveal() {
   const targets = document.querySelectorAll(
-    ".feature-card, .step-card, .privacy-point, .changelog-item, .faq-item, .demo-window"
+    ".showcase, .step-card, .privacy-point, .changelog-item, .faq-item, .demo-window"
   );
   if (!("IntersectionObserver" in window)) return;
   const io = new IntersectionObserver(
