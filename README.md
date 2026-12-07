@@ -17,17 +17,11 @@ website/                       # 本宣传站（推到 Gitee 仓库根目录）
 │   ├── og.png                 # 社交分享封面
 │   ├── wechat-qr.png          # 微信二维码（扫码咨询）
 │   └── shot-*.webp            # 五个模块界面截图
+├── portable/合并说明.txt      # 便携版分卷合并说明
 └── README.md
 ```
 
-Gitee 仓库根目录放安装版；便携版因超过平台单文件上限，拆成两个分卷放在 `portable/`：
-
-```
-WeChatWorkbench-1.3.0.4-Setup-x64.exe                    # 安装版，约 95.7 MiB
-portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1   # 便携版分卷 1，约 63.5 MiB
-portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2   # 便携版分卷 2，约 63.5 MiB
-portable/合并说明.txt                                    # 合并命令说明
-```
+> **安装包不进 Git 仓库。** Gitee 普通仓库单文件上限约 100 MB、且公开仓库里大于 10 MB 的文件走 raw 下载会要求登录，所以安装包统一放到 Gitee「发行版（Release）」附件（单附件 ≤ 100 MB、下载无需登录）。
 
 ## 本地预览
 
@@ -43,25 +37,29 @@ python -m http.server 8080
 
 仓库地址：<https://gitee.com/zcmmmm/wechat-workbench>
 
-1. 把 `website/` 里的**内容**（不是 `website/` 这层目录）推到仓库根目录，再把两个安装包放到根目录。
-2. `app.js` 顶部的 `SITE` 已按「安装包放在仓库根目录 / 便携版分卷放在 `portable/`、走 raw 直链」填好：
+1. 把 `website/` 里的**内容**（不是 `website/` 这层目录）推到仓库根目录：`index.html`、`styles.css`、`app.js`、`assets/`、`portable/`、`README.md`。
+2. **建发行版、传安装包**（只需做一次）：
+   - 打开仓库「发行版 → 新建发行版」，标签填 `v1.3.0.4`；
+   - 上传三个附件：`WeChatWorkbench-1.3.0.4-Setup-x64.exe`、`WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1`、`WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2`；
+   - 发布后下载直链形如 `https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/<文件名>`，与 `app.js` 里已填好的 `SITE` 一致。
+3. `app.js` 顶部的 `SITE` 已按发行版直链填好：
 
 ```js
 const SITE = {
   version: "1.3.0.4",
   releaseDate: "2026 年 12 月",
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
-  setupUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
-  zipUrl:  "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1",
-  zip2Url: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2",
+  releasesUrl: "https://gitee.com/zcmmmm/wechat-workbench/releases",
+  setupUrl: "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
+  zipUrl:  "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1",
+  zip2Url: "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2",
 };
 ```
 
-   - 若仓库默认分支是 `main`，把 `raw/master` 全部改成 `raw/main`。
-
-3. **单文件 100 MB 限制**：Gitee 普通仓库单文件上限约 100 MB。安装版（95.7 MiB）可单个推送；便携版（127 MiB）已拆成两个约 63.5 MiB 的分卷，页面上的「下载便携版」按钮指向分卷 1/2，旁边给出分卷 2/2 与合并说明。若想单文件下载，可在 Gitee 仓库「发行版」上传完整 zip 作为附件，再把 `zipUrl` 改成附件直链。
 4. 开启 Gitee Pages：仓库「服务 → Gitee Pages」，部署分支选 `master`，目录留空。
 5. （可选）上线后把 `index.html` 里 `<meta property="og:image" content="assets/og.png" />` 改成带域名的完整地址，社交分享才能显示封面图。
+
+**为什么便携版要分卷**：Gitee 发行版单附件上限 100 MB，便携版 127 MB 超限，因此拆成两个约 63.5 MB 的分卷，页面上的「下载便携版」按钮指向分卷 1/2，旁边给出分卷 2/2 与合并说明（`portable/合并说明.txt`）。
 
 ## 需要更新内容时
 

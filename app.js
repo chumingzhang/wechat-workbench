@@ -7,13 +7,21 @@
    SITE 配置 —— 部署到 Gitee 时只需改这里（详见 README.md「部署」一节）
    把 REPLACE_ 开头的占位符换成真实 URL；留空则对应按钮置灰。
    -------------------------------------------------------------------------- */
+// 下载与仓库地址集中在 SITE，换仓库 / 换版本时只改这里。
+// 安装包体积超过 Gitee 普通仓库 100MB 单文件上限，走「发行版（Release）」附件：
+//   https://gitee.com/zcmmmm/wechat-workbench/releases
+// 发行版标签须为 v1.3.0.4，附件文件名与下面 URL 末段保持一致。
 const SITE = {
   version: "1.3.0.4",
   releaseDate: "2026 年 12 月",
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
-  setupUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
-  zipUrl: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1",
-  zip2Url: "https://gitee.com/zcmmmm/wechat-workbench/raw/master/portable/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2",
+  releasesUrl: "https://gitee.com/zcmmmm/wechat-workbench/releases",
+  setupUrl:
+    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
+  zipUrl:
+    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part1",
+  zip2Url:
+    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Windows-x64.zip.part2",
 };
 
 /* 判断某个链接是否为待填占位符 */
