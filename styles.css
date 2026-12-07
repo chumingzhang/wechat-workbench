@@ -626,35 +626,45 @@ img { max-width: 100%; display: block; }
 .download-hint a { color: var(--primary); }
 .download-hint a:hover { text-decoration: underline; }
 
-/* ============================== 扫码咨询 ============================== */
-.contact-card {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 44px;
+/* ============================== 悬浮二维码 ============================== */
+/* 固定屏幕左侧竖直居中，窄屏隐藏以免遮挡正文。 */
+.qr-float {
+  position: fixed;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
   align-items: center;
+  gap: 8px;
+  padding: 10px 10px 9px;
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 40px 44px;
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(16, 60, 40, 0.14);
+  transition: box-shadow 0.2s ease;
 }
-.contact-lead { margin: 0 0 18px; color: var(--muted-foreground); font-size: 16px; max-width: 48ch; }
-.contact-points { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
-.contact-points li { position: relative; padding-left: 20px; color: var(--muted-foreground); font-size: 14px; }
-.contact-points li::before {
-  content: ""; position: absolute; left: 0; top: 7px;
-  width: 8px; height: 8px; border-radius: 50%;
-  background: var(--primary);
-}
-.contact-qr { margin: 0; text-align: center; flex: none; }
-.contact-qr img {
+.qr-float:hover { box-shadow: 0 18px 48px rgba(16, 60, 40, 0.2); }
+.qr-float img {
   display: block;
-  width: 300px; height: auto;
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  width: 96px;
+  height: auto;
+  border-radius: 8px;
   background: #fff;
-  padding: 10px;
 }
-.contact-qr figcaption { margin-top: 10px; font-size: 13px; color: var(--muted-foreground); }
+.qr-float span { font-size: 11.5px; letter-spacing: 0.02em; color: var(--muted-foreground); }
+/* 窄屏缩小二维码，尽量不压到正文；手机端隐藏。 */
+@media (max-width: 1400px) {
+  .qr-float { left: 10px; }
+  .qr-float img { width: 72px; }
+}
+@media (max-width: 1200px) {
+  .qr-float { left: 6px; gap: 4px; padding: 6px 6px 5px; }
+  .qr-float img { width: 56px; }
+  .qr-float span { display: none; }
+}
+@media (max-width: 1024px) { .qr-float { display: none; } }
 
 /* ============================== 软件截图 ============================== */
 .shots-section { background: var(--bg-alt); }
@@ -787,7 +797,6 @@ html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .sho
   .feature-grid { grid-template-columns: 1fr; }
   .feature-card-wide { grid-column: auto; }
   .feature-primary { grid-template-columns: 1fr; gap: 22px; }
-  .contact-card { grid-template-columns: 1fr; justify-items: center; text-align: center; }
   .privacy-inner { grid-template-columns: 1fr; gap: 36px; }
   .step-grid { grid-template-columns: 1fr; }
   .shot-grid { grid-template-columns: 1fr; }

@@ -20,7 +20,7 @@
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="主导航">
       <a class="brand" href="#top">
-        <img class="brand-mark" src="assets/icon.svg" alt="" width="30" height="30" />
+        <img class="brand-mark" src="assets/icon.png" alt="" width="30" height="30" />
         <span class="brand-text">
           <span class="brand-name">微信工作台</span>
           <span class="brand-sub">WeChat Workbench</span>
@@ -99,7 +99,7 @@
           <div class="demo-body">
             <aside class="demo-sidebar">
               <div class="demo-side-brand">
-                <img src="assets/icon.svg" alt="" width="22" height="22" />
+                <img src="assets/icon.png" alt="" width="22" height="22" />
                 <span>微信工作台</span>
               </div>
               <nav class="demo-nav" id="demo-nav">
@@ -468,12 +468,12 @@
             <p>正式运行前的核对模式：先验证名单里的每个目标能否被定位到，只报告结果、不做任何操作，确认后再正式运行。</p>
           </details>
           <details class="faq-item">
-            <summary>安装版和便携版有什么区别？<span class="faq-chevron" aria-hidden="true"></span></summary>
-            <p>安装版提供安装位置与桌面 / 开始菜单快捷方式；便携版解压后直接运行 WeChatWorkbench.exe（需保留同级 _internal 目录）。</p>
+            <summary>如何升级到新版本？<span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>下载新版安装包直接覆盖安装即可，配置与本地数据保留；新版本也会在软件内提示更新公告。</p>
           </details>
           <details class="faq-item">
             <summary>需要付费吗？<span class="faq-chevron" aria-hidden="true"></span></summary>
-            <p>本软件为付费产品。授权与价格请通过页面底部的微信二维码咨询。</p>
+            <p>本软件为付费产品。授权与价格请通过左侧悬浮的微信二维码咨询。</p>
           </details>
         </div>
       </div>
@@ -491,41 +491,12 @@
           <div class="download-actions">
             <a class="btn btn-primary btn-lg" data-link="setup" href="#" rel="noopener">
               下载 Windows 版
-              <span class="btn-note">安装版 · Setup-x64.exe</span>
-            </a>
-            <a class="btn btn-ghost btn-lg" data-link="zip" href="#" rel="noopener">
-              下载便携版
-              <span class="btn-note">分卷 1/2 · Windows-x64.zip</span>
+              <span class="btn-note">安装版 · Setup-x64.exe · 约 96 MB</span>
             </a>
           </div>
           <p class="download-hint">
-            安装包托管在 Gitee <a href="https://gitee.com/zcmmmm/wechat-workbench/releases" target="_blank" rel="noopener">发行版</a>。
-            便携版约 127 MB，拆成两个分卷：本按钮为 1/2，
-            <a data-link="zip2" href="#" target="_blank" rel="noopener">下载分卷 2/2</a>，
-            合并方法见 <a href="https://gitee.com/zcmmmm/wechat-workbench/blob/master/portable/合并说明.txt" target="_blank" rel="noopener">合并说明</a>。
+            安装包托管在 Gitee <a href="https://gitee.com/zcmmmm/wechat-workbench/releases" target="_blank" rel="noopener">发行版</a>，点击直接下载；若浏览器拦截，请到发行版页面手动获取。
           </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 扫码咨询 ============ -->
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div class="contact-card">
-          <div class="contact-copy">
-            <p class="section-kicker">获取与咨询</p>
-            <h2 class="section-title">扫码加微信</h2>
-            <p class="contact-lead">获取安装包、授权与使用支持，请扫描右侧二维码添加微信。</p>
-            <ul class="contact-points">
-              <li>获取最新安装包与版本更新</li>
-              <li>授权与价格咨询</li>
-              <li>安装、配置与使用问题答疑</li>
-            </ul>
-          </div>
-          <figure class="contact-qr">
-            <img src="assets/wechat-qr.png" alt="熬日科技微信二维码" loading="lazy" />
-            <figcaption>微信扫码添加</figcaption>
-          </figure>
         </div>
       </div>
     </section>
@@ -563,12 +534,18 @@
     </section>
   </main>
 
+  <!-- 左侧悬浮二维码：固定在屏幕左侧竖直居中，随时可扫 -->
+  <aside class="qr-float" aria-label="扫码加微信">
+    <img src="assets/wechat-qr.png" alt="熬日科技微信二维码" />
+    <span>扫码加微信</span>
+  </aside>
+
   <!-- ============ Footer ============ -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <div class="brand">
-          <img class="brand-mark" src="assets/icon.svg" alt="" width="30" height="30" />
+          <img class="brand-mark" src="assets/icon.png" alt="" width="30" height="30" />
           <span class="brand-text">
             <span class="brand-name">微信工作台</span>
             <span class="brand-sub">WeChat Workbench</span>
