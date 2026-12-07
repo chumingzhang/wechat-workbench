@@ -56,6 +56,21 @@ const SITE = {
 
 4. （可选）上线后把 `index.html` 里 `<meta property="og:image" content="assets/og.png" />` 改成带域名的完整地址，社交分享才能显示封面图。
 
+## 镜像到 GitHub
+
+仓库已同步到 <https://github.com/chumingzhang/wechat-workbench>（内容与 Gitee 完全一致：`master` 分支 + `v1.3.0.4` 标签，17 个文件，不含安装包）。
+
+`website/` 里已经加好 `github` 远端，之后两边一起推：
+
+```bash
+git push origin master --tags    # Gitee
+git push github master --tags    # GitHub（凭据由 Git Credential Manager 管理）
+```
+
+想用 GitHub Pages 托管：仓库 **Settings → Pages → Build and deployment** 选「Deploy from a branch」，分支选 `master`、目录选 `/(root)`，保存后几分钟可访问 <https://chumingzhang.github.io/wechat-workbench/>。国内访问速度一般，正式对外建议仍用下表的国内方案。
+
+> 安装包不在 GitHub 仓库里（GitHub 普通仓库不适合放大文件，且已在 Gitee 建好发行版），所以页面上的下载按钮依旧指向 Gitee 发行版附件，跨站链接可正常下载。
+
 ## 托管地址（Gitee Pages 已下线）
 
 **Gitee Pages 于 2024 年 5 月起停止服务**，仓库本身只剩「代码托管 + 发行版」，不能直接开静态站。国内可用平替：
