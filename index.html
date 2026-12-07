@@ -257,48 +257,70 @@
       </div>
     </section>
 
-    <!-- ============ 功能概览（真实界面展示） ============ -->
+    <!-- ============ 功能概览（每个模块一个框） ============ -->
     <section class="section features-section" id="features">
       <div class="container">
-        <div class="showcase">
-          <header class="showcase-head">
-            <p class="section-kicker">功能概览</p>
-            <h2 class="showcase-title">五大模块 · 看看真实界面</h2>
-            <p class="showcase-lede">
-              以「添加好友」为主打模块，另外四个覆盖发消息、转发、导出与多开。点击任意截图可放大查看。
-            </p>
-          </header>
+        <div class="section-head">
+          <p class="section-kicker">功能概览</p>
+          <h2 class="section-title">五大模块 · 看看真实界面</h2>
+          <p class="section-sub">以「添加好友」为主打模块，另外四个覆盖发消息、转发、导出与多开。点击截图可放大查看。</p>
+        </div>
 
-          <div class="showcase-grid">
-            <button class="shot showcase-shot showcase-shot-wide" data-shot="assets/shot-add.webp" aria-label="查看「添加好友」界面大图">
+        <div class="module-grid">
+          <article class="module-card module-card-wide">
+            <header class="module-head">
+              <span class="module-kicker">01 · ADD FRIEND</span>
+              <h3 class="module-title">添加好友</h3>
+            </header>
+            <button class="shot" data-shot="assets/shot-add.webp" aria-label="查看「添加好友」界面大图">
               <img src="assets/shot-add.webp" alt="添加好友模块界面" loading="lazy" />
-              <span class="shot-label">添加好友 · 主打模块</span>
             </button>
-            <button class="shot showcase-shot" data-shot="assets/shot-send.webp" aria-label="查看「发送消息」界面大图">
-              <img src="assets/shot-send.webp" alt="发送消息模块界面" loading="lazy" />
-              <span class="shot-label">发送消息</span>
-            </button>
-            <button class="shot showcase-shot" data-shot="assets/shot-forward.webp" aria-label="查看「转发消息」界面大图">
-              <img src="assets/shot-forward.webp" alt="转发消息模块界面" loading="lazy" />
-              <span class="shot-label">转发消息</span>
-            </button>
-            <button class="shot showcase-shot" data-shot="assets/shot-export.webp" aria-label="查看「导出通讯录」界面大图">
-              <img src="assets/shot-export.webp" alt="导出通讯录模块界面" loading="lazy" />
-              <span class="shot-label">导出通讯录</span>
-            </button>
-            <button class="shot showcase-shot" data-shot="assets/shot-multi.webp" aria-label="查看「微信多开」界面大图">
-              <img src="assets/shot-multi.webp" alt="微信多开模块界面" loading="lazy" />
-              <span class="shot-label">微信多开</span>
-            </button>
-          </div>
+            <p class="module-note">从 Excel / CSV 导入名单，搜索、申请、留言、备注、标签全自动，结果回写表格。支持「仅预演」先核对名单与目标能否定位，已是好友的自动跳过。</p>
+          </article>
 
-          <div class="showcase-notes">
-            <p><b>01 添加好友</b> 从 Excel / CSV 导入名单，搜索、申请、留言、备注、标签全自动，结果回写表格。</p>
-            <p><b>02 发送消息</b> 勾选好友（可按标签筛选、一键全选），一次群发文本与文件。</p>
-            <p><b>03 转发消息</b> 从文件传输助手选消息，再勾选好友，批量转发文本 / 文件 / 图片 / 视频。</p>
-            <p><b>04 导出通讯录</b> 按标签筛选后导出 Excel，14 列字段含备注与标签。</p>
-            <p><b>05 微信多开</b> 输入数量自动连续启动，1 ~ 50 个实例，逐个扫码登录。</p>
-          </div>
+          <article class="module-card">
+            <header class="module-head">
+              <span class="module-kicker">02 · SEND</span>
+              <h3 class="module-title">发送消息</h3>
+            </header>
+            <button class="shot" data-shot="assets/shot-send.webp" aria-label="查看「发送消息」界面大图">
+              <img src="assets/shot-send.webp" alt="发送消息模块界面" loading="lazy" />
+            </button>
+            <p class="module-note">勾选好友（可按标签筛选、一键全选），右侧编辑文本与文件，一次群发给所有选中的人，右侧日志实时记录每一步。</p>
+          </article>
+
+          <article class="module-card">
+            <header class="module-head">
+              <span class="module-kicker">03 · FORWARD</span>
+              <h3 class="module-title">转发消息</h3>
+            </header>
+            <button class="shot" data-shot="assets/shot-forward.webp" aria-label="查看「转发消息」界面大图">
+              <img src="assets/shot-forward.webp" alt="转发消息模块界面" loading="lazy" />
+            </button>
+            <p class="module-note">从文件传输助手选择消息，再勾选目标好友，一次完成转发，支持文本 / 文件 / 图片 / 视频。</p>
+          </article>
+
+          <article class="module-card">
+            <header class="module-head">
+              <span class="module-kicker">04 · EXPORT</span>
+              <h3 class="module-title">导出通讯录</h3>
+            </header>
+            <button class="shot" data-shot="assets/shot-export.webp" aria-label="查看「导出通讯录」界面大图">
+              <img src="assets/shot-export.webp" alt="导出通讯录模块界面" loading="lazy" />
+            </button>
+            <p class="module-note">查看好友列表，按标签筛选，勾选后导出为 Excel，14 列字段含备注与标签，全程本地生成。</p>
+          </article>
+
+          <article class="module-card">
+            <header class="module-head">
+              <span class="module-kicker">05 · MULTI OPEN</span>
+              <h3 class="module-title">微信多开</h3>
+            </header>
+            <button class="shot" data-shot="assets/shot-multi.webp" aria-label="查看「微信多开」界面大图">
+              <img src="assets/shot-multi.webp" alt="微信多开模块界面" loading="lazy" />
+            </button>
+            <p class="module-note">输入要打开的数量，自动找到微信后一次性连续启动，1 ~ 50 个实例，逐个扫码登录。</p>
+          </article>
         </div>
       </div>
     </section>

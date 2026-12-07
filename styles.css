@@ -413,71 +413,66 @@ img { max-width: 100%; display: block; }
 .log-line .log-time { color: var(--primary); opacity: 0.7; margin-right: 6px; }
 .log-line.log-ok { color: var(--foreground); }
 
-/* ============================== 功能概览（真实界面展示） ============================== */
-/* 整体一个外框：顶部大标题居中，中间真实界面截图，底部小字介绍 */
-.showcase {
+/* ============================== 功能概览（每个模块一个框） ============================== */
+.module-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.module-card {
+  display: flex;
+  flex-direction: column;
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 24px;
-  padding: 52px 44px 44px;
-  box-shadow: 0 24px 60px rgba(16, 60, 40, 0.07);
+  border-radius: 18px;
+  padding: 26px 26px 24px;
+  box-shadow: 0 14px 36px rgba(16, 60, 40, 0.05);
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
-.showcase-head { text-align: center; max-width: 760px; margin: 0 auto 40px; }
-.showcase-head .section-kicker { text-align: center; }
-.showcase-title {
-  margin: 10px 0 16px;
-  font-size: clamp(30px, 4vw, 46px);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
+.module-card:hover {
+  border-color: rgba(0, 195, 117, 0.45);
+  box-shadow: 0 20px 44px rgba(16, 60, 40, 0.09);
+  transform: translateY(-2px);
 }
-.showcase-lede { margin: 0; color: var(--muted-foreground); font-size: 16px; line-height: 1.75; }
+/* 主打模块占两栏，标题放大 */
+.module-card-wide { grid-column: 1 / -1; }
 
-/* 截图：主打模块占两栏，其余各占一栏 */
-.showcase-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+/* 标题：顶部放大居中 */
+.module-head { text-align: center; margin-bottom: 20px; }
+.module-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--muted-foreground);
+}
+.module-title {
+  margin: 8px 0 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-align: center;
+}
+.module-card-wide .module-title { font-size: clamp(30px, 3.4vw, 40px); }
+
+/* 中间：真实界面截图 */
 .shot {
   position: relative;
   display: block;
   width: 100%;
   padding: 0;
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 12px;
   overflow: hidden;
   background: var(--bg-alt);
   cursor: zoom-in;
-  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
-.shot:hover { border-color: var(--primary); box-shadow: 0 12px 30px rgba(16, 60, 40, 0.12); transform: translateY(-2px); }
 .shot img { display: block; width: 100%; height: auto; }
-.shot-label {
-  position: absolute;
-  left: 12px; bottom: 12px;
-  padding: 5px 13px;
-  border-radius: 999px;
-  background: rgba(13, 18, 15, 0.82);
-  backdrop-filter: blur(6px);
-  color: #f0f7f2;
-  font-size: 13px;
-  border: 1px solid var(--border);
-}
-.showcase-shot-wide { grid-column: 1 / -1; }
+.shot:hover { border-color: var(--primary); }
 
-/* 底部小字介绍 */
-.showcase-notes {
-  margin-top: 30px;
-  padding-top: 24px;
-  border-top: 1px dashed var(--border);
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px 32px;
-}
-.showcase-notes p {
-  margin: 0;
+/* 底部：小字介绍 */
+.module-note {
+  margin: 16px 0 0;
   font-size: 13px;
   line-height: 1.75;
+  text-align: center;
   color: var(--muted-foreground);
 }
-.showcase-notes b { color: var(--foreground); font-weight: 600; margin-right: 6px; }
 
 /* ============================== 数据处理 ============================== */
 .privacy-section { background: var(--bg-alt); }
@@ -691,19 +686,19 @@ img { max-width: 100%; display: block; }
 
 /* ============================== 入场动效 ============================== */
 /* 仅在 JS 可用时启用隐藏→显现动效；无 JS 时内容默认可见，保证可访问性。 */
-html.js .showcase, html.js .step-card, html.js .privacy-point,
+html.js .module-card, html.js .step-card, html.js .privacy-point,
 html.js .changelog-item, html.js .faq-item, html.js .demo-window {
   opacity: 0;
   transform: translateY(14px);
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
-html.js .showcase.is-revealed, html.js .step-card.is-revealed, html.js .privacy-point.is-revealed,
+html.js .module-card.is-revealed, html.js .step-card.is-revealed, html.js .privacy-point.is-revealed,
 html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .demo-window.is-revealed {
   opacity: 1;
   transform: none;
 }
 @media (prefers-reduced-motion: reduce) {
-  html.js .showcase, html.js .step-card, html.js .privacy-point,
+  html.js .module-card, html.js .step-card, html.js .privacy-point,
   html.js .changelog-item, html.js .faq-item, html.js .demo-window {
     opacity: 1;
     transform: none;
@@ -733,11 +728,10 @@ html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed, html.js .dem
   .demo-side-foot { display: none; }
   .demo-log { display: none; }
   .demo-main { min-height: 320px; }
-  .showcase { padding: 30px 20px 26px; }
-  .showcase-title { font-size: 30px; }
-  .showcase-grid { grid-template-columns: 1fr; }
-  .showcase-shot-wide { grid-column: auto; }
-  .showcase-notes { grid-template-columns: 1fr; }
+  .module-grid { grid-template-columns: 1fr; }
+  .module-card-wide { grid-column: auto; }
+  .module-card-wide .module-title { font-size: 26px; }
+  .module-card { padding: 22px 20px 20px; }
   .privacy-inner { grid-template-columns: 1fr; gap: 36px; }
   .step-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; }
