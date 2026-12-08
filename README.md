@@ -7,7 +7,6 @@
   <img alt="处理方式" src="https://img.shields.io/badge/数据-本机处理-5f6b63" />
 </p>
 
-面向 **Windows 微信 4.x 桌面端** 的批量自动化工具。批量添加好友、发送消息、转发消息、导出通讯录、微信多开——五个模块，把琐碎的手工操作变成一次运行。
 
 [**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
 
