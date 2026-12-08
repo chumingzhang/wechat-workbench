@@ -100,7 +100,7 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 <details>
 <summary><b>需要付费吗？</b></summary>
 
-本软件为付费产品。授权与价格请扫描下方微信二维码咨询。
+可以先免费试用 3 天。安装后打开软件，在授权中心点「开始 3 天免费试用」即可使用全部功能 3 天，不需要授权码；试用结束后需购买正式授权才能继续使用。授权与价格请扫描下方微信二维码咨询。
 </details>
 
 ## 下载
@@ -108,6 +108,8 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 当前版本 **v1.3.0.4** · Windows 10 / 11 · x64
 
 [**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe)　安装版 · Setup-x64.exe · 约 96 MB
+
+> **没有授权码也可以先用**：安装后点「开始 3 天免费试用」，3 天内全部功能免费体验，到期后再购买授权。
 
 安装包托管在 Gitee [发行版](https://gitee.com/zcmmmm/wechat-workbench/releases)，点击直接下载；若浏览器拦截，请到发行版页面手动获取。
 

@@ -384,6 +384,17 @@ img { max-width: 100%; display: block; }
 }
 .download-card .section-head { margin-bottom: 34px; }
 .download-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.download-trial {
+  display: inline-block;
+  margin: 18px 0 0;
+  padding: 8px 18px;
+  border: 1px solid rgba(0, 195, 117, 0.35);
+  border-radius: 999px;
+  background: rgba(0, 195, 117, 0.12);
+  color: var(--secondary-foreground);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
 .download-hint { margin: 22px 0 0; color: var(--muted-foreground); font-size: 13.5px; }
 .download-hint a { color: var(--primary); }
 .download-hint a:hover { text-decoration: underline; }
