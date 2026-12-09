@@ -17,7 +17,7 @@ const SITE = {
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
   releasesUrl: "https://gitee.com/zcmmmm/wechat-workbench/releases",
   setupUrl:
-    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe",
+    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.5-Windows-x64.zip",
 };
 
 /* 判断某个链接是否为待填占位符 */

@@ -8,7 +8,7 @@
 </p>
 
 
-[**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
+[**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
 
 ![添加好友](assets/shot-add.webp)
 
@@ -106,7 +106,7 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 
 当前版本 **v1.3.0.4** · Windows 10 / 11 · x64
 
-[**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.4-Setup-x64.exe)　安装版 · Setup-x64.exe · 约 96 MB
+[**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　Windows-x64.zip · 约 74 MB
 
 > **没有授权码也可以先用**：安装后点「开始 3 天免费试用」，3 天内全部功能免费体验，到期后再购买授权。
 
