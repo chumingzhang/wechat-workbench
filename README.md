@@ -1,14 +1,14 @@
 # 微信工作台 · 把重复的微信操作批量做完
 
 <p>
-  <img alt="版本" src="https://img.shields.io/badge/v1.3.0.4-已发布-00c375" />
+  <img alt="版本" src="https://img.shields.io/badge/v1.3.0.5-已发布-00c375" />
   <img alt="平台" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-191919" />
   <img alt="微信" src="https://img.shields.io/badge/微信-4.x-00c375" />
   <img alt="处理方式" src="https://img.shields.io/badge/数据-本机处理-5f6b63" />
 </p>
 
 
-[**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
+[**下载 Windows 版**](https://my.feishu.cn/file/S3YTbNC8aoR3wmxfSzZcxhGrnEf?from=from_copylink)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
 
 ![添加好友](assets/shot-add.webp)
 
@@ -20,7 +20,7 @@
 
 ![添加好友](assets/shot-add.webp)
 
-从 Excel / CSV 导入名单，搜索、申请、留言、备注、标签全自动，结果回写表格。支持「仅预演」先核对名单与目标能否定位，已是好友的自动跳过。
+从 Excel / CSV 导入名单，搜索、申请、留言、备注、标签全自动，结果回写表格，已是好友的自动跳过。
 
 ### 02 · 发送消息
 
@@ -51,7 +51,6 @@
 聊天数据与所有操作都在你的电脑上完成。软件不建立云端账号，也不把聊天内容上传到任何服务器。
 
 - **本机读取与解析** —— 消息与通讯录数据在本地数据库读取，不出本机。
-- **先「仅预演」再运行** —— 每次批量操作前先核对名单与目标能否定位，确认无误再正式运行。
 - **随时停止** —— 运行中日志坞实时打印每一步，需要时一键停止。
 
 ## 快速上手
@@ -59,12 +58,12 @@
 从安装到第一次批量运行，只需要几分钟。
 
 1. **安装并登录微信** —— 下载安装微信工作台，登录电脑微信并保持窗口不最小化。
-2. **先「仅预演」核对名单** —— 五个模块都支持先预演，确认名单与目标都能定位，再正式运行。
+2. **核对名单与目标** —— 运行前确认名单与目标都能定位，再正式运行。
 3. **查看日志与结果** —— 右侧日志坞实时记录每一步结果；失败项会标注原因，改好名单重跑即可。
 
 ## 版本更新
 
-### v1.3.0.4
+### v1.3.0.5
 
 - **新增「添加好友」批量流程** —— 读入 Excel / CSV 名单，逐条搜索、申请、留言、备注、标签，结果自动回写表格。
 - **结构化界面定位** —— 新增元素库，按路径逐层定位控件，定位更快更稳，出错自动降级兜底。
@@ -91,12 +90,6 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 </details>
 
 <details>
-<summary><b>「仅预演」是什么？</b></summary>
-
-正式运行前的核对模式：先验证名单里的每个目标能否被定位到，只报告结果、不做任何操作，确认后再正式运行。
-</details>
-
-<details>
 <summary><b>需要付费吗？</b></summary>
 
 可以先免费试用 3 天。安装后打开软件，在授权中心点「开始 3 天免费试用」即可使用全部功能 3 天，不需要授权码；试用结束后需购买正式授权才能继续使用。授权与价格请扫描下方微信二维码咨询。
@@ -104,13 +97,13 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 
 ## 下载
 
-当前版本 **v1.3.0.4** · Windows 10 / 11 · x64
+当前版本 **v1.3.0.5** · Windows 10 / 11 · x64
 
-[**下载 Windows 版**](https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　Windows-x64.zip · 约 74 MB
+[**下载 Windows 版**](https://my.feishu.cn/file/S3YTbNC8aoR3wmxfSzZcxhGrnEf?from=from_copylink)　Windows-x64.zip · 约 74 MB
 
 > **没有授权码也可以先用**：安装后点「开始 3 天免费试用」，3 天内全部功能免费体验，到期后再购买授权。
 
-安装包托管在 Gitee [发行版](https://gitee.com/zcmmmm/wechat-workbench/releases)，点击直接下载；若浏览器拦截，请到发行版页面手动获取。
+安装包托管在飞书云盘，点击直接下载；若提示登录，请登录飞书账号后获取。
 
 ## 获取与咨询
 

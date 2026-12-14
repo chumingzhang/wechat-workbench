@@ -8,16 +8,15 @@
    把 REPLACE_ 开头的占位符换成真实 URL；留空则对应按钮置灰。
    -------------------------------------------------------------------------- */
 // 下载与仓库地址集中在 SITE，换仓库 / 换版本时只改这里。
-// 安装包走「发行版（Release）」附件：单文件超过 100MB 或仓库内 >10MB 的文件
-// 直接走 raw 会要求登录，所以不放进 Git。
-// 发行版标签须为 v1.3.0.4，附件文件名与下面 URL 末段保持一致。
+// 安装包托管在飞书云盘（链接见 setupUrl），不放进 Git 仓库。
+// 若提示登录，需先登录飞书账号才能下载。
 const SITE = {
-  version: "1.3.0.4",
+  version: "1.3.0.5",
   releaseDate: "2026 年 12 月",
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
   releasesUrl: "https://gitee.com/zcmmmm/wechat-workbench/releases",
   setupUrl:
-    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.3.0.4/WeChatWorkbench-1.3.0.5-Windows-x64.zip",
+    "https://my.feishu.cn/file/S3YTbNC8aoR3wmxfSzZcxhGrnEf?from=from_copylink",
 };
 
 /* 判断某个链接是否为待填占位符 */
