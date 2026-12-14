@@ -8,7 +8,7 @@
 </p>
 
 
-[**下载 Windows 版**](https://my.feishu.cn/file/S3YTbNC8aoR3wmxfSzZcxhGrnEf?from=from_copylink)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
+[**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.3.0.5/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
 
 ![添加好友](assets/shot-add.webp)
 
@@ -99,11 +99,11 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 
 当前版本 **v1.3.0.5** · Windows 10 / 11 · x64
 
-[**下载 Windows 版**](https://my.feishu.cn/file/S3YTbNC8aoR3wmxfSzZcxhGrnEf?from=from_copylink)　Windows-x64.zip · 约 114 MB
+[**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.3.0.5/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　Windows-x64.zip · 约 114 MB
 
 > **没有授权码也可以先用**：安装后点「开始 3 天免费试用」，3 天内全部功能免费体验，到期后再购买授权。
 
-安装包托管在飞书云盘，点击直接下载；若提示登录，请登录飞书账号后获取。
+安装包托管在 GitHub 发行版，点击直接下载；若无法访问 GitHub，可扫码联系获取。
 
 ## 获取与咨询
 
