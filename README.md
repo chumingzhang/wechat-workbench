@@ -99,6 +99,8 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 
 当前版本 **v1.3.0.5** · Windows 10 / 11 · x64
 
+通过 Github 下载，如果下载慢直接加微信。
+
 [**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.3.0.5/WeChatWorkbench-1.3.0.5-Windows-x64.zip)　Windows-x64.zip · 约 114 MB
 
 > **没有授权码也可以先用**：安装后点「开始 3 天免费试用」，3 天内全部功能免费体验，到期后再购买授权。
