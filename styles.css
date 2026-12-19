@@ -548,3 +548,11 @@ html.js .changelog-item.is-revealed, html.js .faq-item.is-revealed {
   .hero-actions .btn { width: 100%; }
   .download-actions .btn { width: 100%; }
 }
+
+/* 常见问题直接显示答案。 */
+.faq-item h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+.faq-item p { margin: 0; }
+.download-section { padding-top: 48px; }
+
+.faq-item { padding: 20px 22px; }
+.faq-item p { padding: 0; }
