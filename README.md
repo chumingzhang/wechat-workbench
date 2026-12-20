@@ -1,14 +1,14 @@
 # 微信工作台 · 把重复的微信操作批量做完
 
 <p>
-  <img alt="版本" src="https://img.shields.io/badge/v1.4.3-已发布-00c375" />
+  <img alt="版本" src="https://img.shields.io/badge/v1.4.4-已发布-00c375" />
   <img alt="平台" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-191919" />
   <img alt="微信" src="https://img.shields.io/badge/微信-4.x-00c375" />
   <img alt="处理方式" src="https://img.shields.io/badge/数据-本机处理-5f6b63" />
 </p>
 
 
-[**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.4.3/WeChatWorkbench-1.4.3-Windows-x64.zip)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
+[**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.4.4/WeChatWorkbench-1.4.4-Windows-x64.zip)　·　Windows 10 / 11 · x64　·　微信 4.x　·　本机处理
 
 ![添加好友](assets/shot-add.webp)
 
@@ -77,11 +77,11 @@ Windows 10 / 11（x64），微信 4.1.12 及以上。已在微信 4.1.15、4.2.0
 
 ## 下载
 
-当前版本 **v1.4.3** · Windows 10 / 11 · x64
+当前版本 **v1.4.4** · Windows 10 / 11 · x64
 
 通过 Github 下载，如果下载慢直接加微信。
 
-[**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.4.3/WeChatWorkbench-1.4.3-Windows-x64.zip)　Windows-x64.zip · 解压即用 · 免安装
+[**下载 Windows 版**](https://github.com/chumingzhang/wechat-workbench/releases/download/v1.4.4/WeChatWorkbench-1.4.4-Windows-x64.zip)　Windows-x64.zip · 解压即用 · 免安装
 
 > **没有授权码也可以先用**：解压并打开软件后点「开始 7 天免费试用」，7 天内全部功能免费体验，到期后再购买授权。
 
