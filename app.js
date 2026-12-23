@@ -8,14 +8,14 @@
    把 REPLACE_ 开头的占位符换成真实 URL；留空则对应按钮置灰。
    -------------------------------------------------------------------------- */
 // 下载与仓库地址集中在 SITE，换仓库 / 换版本时只改这里。
-// 绿色版托管在 Gitee 发行版（v1.4.10），点击链接直接下载，不放进 Git 仓库。
+// 绿色版托管在 Gitee 发行版（v1.4.11），点击链接直接下载，不放进 Git 仓库。
 const SITE = {
-  version: "1.4.10",
+  version: "1.4.11",
   releaseDate: "2026 年 12 月",
   repoUrl: "https://gitee.com/zcmmmm/wechat-workbench",
   releasesUrl: "https://gitee.com/zcmmmm/wechat-workbench/releases",
   setupUrl:
-    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.4.10/WeChatWorkbench-1.4.10-Windows-x64.zip",
+    "https://gitee.com/zcmmmm/wechat-workbench/releases/download/v1.4.11/WeChatWorkbench-1.4.11-Windows-x64.zip",
 };
 
 /* 判断某个链接是否为待填占位符 */
